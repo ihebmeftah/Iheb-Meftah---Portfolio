@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:websiteportfilio/features/stack/tech_catalog.dart';
 
 class TechMark extends StatelessWidget {

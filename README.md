@@ -41,7 +41,7 @@ Projects currently linked from the site:
 
 ## Run locally
 
-Requires the Flutter SDK listed in `pubspec.yaml` (`sdk: ^3.13.0`).
+Requires the Flutter SDK listed in `pubspec.yaml` (Flutter `>=3.50.0`, Dart `^3.14.0`).
 
 ```bash
 flutter pub get

@@ -68,7 +68,7 @@ class TechPreview extends StatelessWidget {
         const SizedBox(height: 22),
         LayoutBuilder(
           builder: (context, constraints) {
-            final columns = constraints.maxWidth >= 900 ? 3 : 1;
+            final columns = constraints.maxWidth >= 760 ? 2 : 1;
             const gap = 14.0;
             if (columns == 1) {
               return Column(
@@ -80,16 +80,27 @@ class TechPreview extends StatelessWidget {
                 ],
               );
             }
-            return IntrinsicHeight(
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  for (var i = 0; i < techCatalog.length; i++) ...[
-                    if (i > 0) const SizedBox(width: gap),
-                    Expanded(child: _FamilyPreview(family: techCatalog[i])),
-                  ],
+            return Column(
+              children: [
+                for (var i = 0; i < techCatalog.length; i += columns) ...[
+                  if (i > 0) const SizedBox(height: gap),
+                  IntrinsicHeight(
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (var j = i; j < i + columns; j++) ...[
+                          if (j > i) const SizedBox(width: gap),
+                          Expanded(
+                            child: j < techCatalog.length
+                                ? _FamilyPreview(family: techCatalog[j])
+                                : const SizedBox.shrink(),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
                 ],
-              ),
+              ],
             );
           },
         ),

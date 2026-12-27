@@ -56,7 +56,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get heroSummary =>
-      'Mobile-Entwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag. Ich liefere Flutter-Anwendungen für iOS und Android, von der Funktion bis zum Release, und bringe auch Java und Systemdesign mit. Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet.';
+      'Mobile-Entwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag. Ich liefere Flutter-Anwendungen für iOS und Android, von der Funktion bis zum Release, und bringe auch Java und Systemdesign mit. Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet. Mit KI-Agenten (Claude Code, Cursor, GitHub Copilot) arbeite ich strukturiert: mit klaren Projektregeln, Tests und Code-Reviews.';
 
   @override
   String get profileMobile => 'Mobile-Entwickler';
@@ -72,7 +72,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get heroSummarySoftware =>
-      'Softwareentwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag im Produktteam. Ich entwerfe mobile Produkte und die Dienste dahinter, mit Java, Systemdesign, Flutter und REST. Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet.';
+      'Softwareentwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag im Produktteam. Ich entwerfe mobile Produkte und die Dienste dahinter, mit Java, Systemdesign, Flutter und REST. Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet. Mit KI-Agenten (Claude Code, Cursor, GitHub Copilot) arbeite ich strukturiert: mit klaren Projektregeln, Tests und Code-Reviews.';
 
   @override
   String get ctaWork => 'Werdegang ansehen';
@@ -279,6 +279,20 @@ class AppLocalizationsDe extends AppLocalizations {
       'Client in Ionic/TypeScript und nativer SwiftUI-Client zur selben Produktidee.';
 
   @override
+  String get project5Title => 'Taskflow';
+
+  @override
+  String get project5Body =>
+      'Team-Workspace mit einer Dart-REST-API auf Basis von Relic und einem Flutter-Web-Client. Kanban-Aufgaben, Kalender, Echtzeit-Postfach über WebSocket und Berechtigungen pro Benutzer, mit PostgreSQL und Redis.';
+
+  @override
+  String get project6Title => 'DAW Music Maker (in Entwicklung)';
+
+  @override
+  String get project6Body =>
+      'Kollaboratives Musikstudio mit Flutter-Client und Serverpod-Backend. Konten, geteilte Projekte mit Rollen und Einladungen sowie ein Studio mit gemeinsamem Tempo und Metronom.';
+
+  @override
   String get langArabic => 'Arabisch';
 
   @override
@@ -330,7 +344,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get stackFlutterProof =>
-      'Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet. Tausende Lehrkräfte, Schüler, Schulverwalter und Eltern nutzen sie. Diese Apps laufen mit GetX. Daneben nutze ich BLoC und Cubit, wenn eine Funktion ein klares Zustandsmodell braucht, Riverpod für abgegrenzten Zustand, und go_router, Dio und Retrofit, wenn Navigation und API-Clients typisiert bleiben sollen.';
+      'Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet. Tausende Lehrkräfte, Schüler, Schulverwalter und Eltern nutzen sie. Diese Apps laufen mit GetX. Daneben nutze ich BLoC und Cubit, wenn eine Funktion ein klares Zustandsmodell braucht, Riverpod für abgegrenzten Zustand, und go_router, Dio und Retrofit, wenn Navigation und API-Clients typisiert bleiben sollen. Auch auf dem Server schreibe ich Dart: mit Serverpod für DAW Music Maker und Sip & Sync, mit Relic für die Taskflow-API.';
 
   @override
   String get stackNestTitle => 'NestJS';
@@ -353,6 +367,17 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get stackAlsoProof =>
       'Java und Systemdesign stehen neben der mobilen Arbeit. CI/CD bringt einen Build bis in den App Store und den Play Store. Das Filmprojekt gibt es als SwiftUI-Client und als Ionic-Client.';
+
+  @override
+  String get stackAiTitle => 'KI-Agenten';
+
+  @override
+  String get stackAiLine =>
+      'Claude Code, Cursor und Copilot, eingesetzt mit Regeln, Tests und Reviews.';
+
+  @override
+  String get stackAiProof =>
+      'Ein KI-Agent ist für mich Teil des Entwicklungsprozesses, keine Abkürzung. Das Repository erklärt ihm, wie das Projekt funktioniert: Architekturregeln, Konventionen, wiederverwendbare Skills und MCP-Server für Dart und Serverpod. Die Verantwortung für den Entwurf bleibt bei mir, und Tests und Code-Reviews entscheiden, was übernommen wird. Taskflow und DAW Music Maker enthalten dieses Setup öffentlich.';
 
   @override
   String get techCatProduct => 'Produkt';
@@ -397,6 +422,12 @@ class AppLocalizationsDe extends AppLocalizations {
   String get techCatRelease => 'Release';
 
   @override
+  String get techCatAgent => 'KI-Agent';
+
+  @override
+  String get techCatTooling => 'Werkzeuge';
+
+  @override
   String get techFlutterDetail => 'Oberflächen für iOS, Android und Web';
 
   @override
@@ -431,7 +462,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get techServerpodDetail =>
-      'Dart-Backend für Live-Bestellungen und Bestände';
+      'Dart-Backend für Sip & Sync und DAW Music Maker';
+
+  @override
+  String get techRelicDetail =>
+      'Dart-Webserver hinter der REST-API von Taskflow';
 
   @override
   String get techNestDetail => 'Module, Injection und eine klare Servergrenze';
@@ -455,6 +490,9 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get techPostgresDetail =>
       'Relationale Daten bei einem strengen Modell';
+
+  @override
+  String get techRedisDetail => 'Caching, Rate-Limits und Echtzeit-Ereignisse';
 
   @override
   String get techMongoDetail =>
@@ -510,6 +548,21 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get techAngularDetail => 'Strukturierte Anwendungen im Browser';
+
+  @override
+  String get techClaudeDetail =>
+      'Projektregeln, eigene Skills und Review-Agenten';
+
+  @override
+  String get techCursorDetail =>
+      'Gezielte Regeln für Flutter, Server und Tests';
+
+  @override
+  String get techCopilotDetail =>
+      'Repository-Anweisungen für jeden Teil des Codes';
+
+  @override
+  String get techMcpDetail => 'Dart- und Serverpod-Werkzeuge für den Agenten';
 
   @override
   String get footerCvTitle => 'Lebenslauf laden';

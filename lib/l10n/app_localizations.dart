@@ -190,7 +190,7 @@ abstract class AppLocalizations {
   /// No description provided for @heroSummary.
   ///
   /// In en, this message translates to:
-  /// **'Mobile developer in Germany, looking for a new position and a new way to contribute. I ship Flutter applications for iOS and Android, from the first feature through release, and I also work with Java and system design. At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent.'**
+  /// **'Mobile developer in Germany, looking for a new position and a new way to contribute. I ship Flutter applications for iOS and Android, from the first feature through release, and I also work with Java and system design. At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent. I use AI coding agents (Claude Code, Cursor, GitHub Copilot) in a structured way: clear project rules, tests, and code review.'**
   String get heroSummary;
 
   /// No description provided for @profileMobile.
@@ -220,7 +220,7 @@ abstract class AppLocalizations {
   /// No description provided for @heroSummarySoftware.
   ///
   /// In en, this message translates to:
-  /// **'Software engineer in Germany, looking for a new position and a new way to contribute on a product team. I design mobile products and the services behind them, with Java, system design, Flutter, and REST. At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent.'**
+  /// **'Software engineer in Germany, looking for a new position and a new way to contribute on a product team. I design mobile products and the services behind them, with Java, system design, Flutter, and REST. At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent. I use AI coding agents (Claude Code, Cursor, GitHub Copilot) in a structured way: clear project rules, tests, and code review.'**
   String get heroSummarySoftware;
 
   /// No description provided for @ctaWork.
@@ -595,6 +595,30 @@ abstract class AppLocalizations {
   /// **'Ionic/TypeScript client and a native SwiftUI client, against the same product idea.'**
   String get project4Body;
 
+  /// No description provided for @project5Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Taskflow'**
+  String get project5Title;
+
+  /// No description provided for @project5Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Team workspace with a Dart REST API built on Relic and a Flutter web client. Kanban tasks, calendar, real-time inbox over WebSocket, and permissions per user, on PostgreSQL and Redis.'**
+  String get project5Body;
+
+  /// No description provided for @project6Title.
+  ///
+  /// In en, this message translates to:
+  /// **'DAW Music Maker (in progress)'**
+  String get project6Title;
+
+  /// No description provided for @project6Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Collaborative music studio with a Flutter client and a Serverpod backend. Accounts, project sharing with roles and invitations, and a studio with a shared tempo and metronome.'**
+  String get project6Body;
+
   /// No description provided for @langArabic.
   ///
   /// In en, this message translates to:
@@ -694,7 +718,7 @@ abstract class AppLocalizations {
   /// No description provided for @stackFlutterProof.
   ///
   /// In en, this message translates to:
-  /// **'At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent, used by thousands of teachers, students, administrators, and parents. Those apps run on GetX. Around that I use BLoC and Cubit when a feature wants an explicit state model, Riverpod for scoped state, and go_router, Dio, and Retrofit when navigation and API clients should stay typed.'**
+  /// **'At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent, used by thousands of teachers, students, administrators, and parents. Those apps run on GetX. Around that I use BLoC and Cubit when a feature wants an explicit state model, Riverpod for scoped state, and go_router, Dio, and Retrofit when navigation and API clients should stay typed. On the server I also write Dart, with Serverpod for DAW Music Maker and Sip & Sync, and Relic for the Taskflow API.'**
   String get stackFlutterProof;
 
   /// No description provided for @stackNestTitle.
@@ -732,6 +756,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Java and system design sit next to the mobile work. CI/CD carries a build through to the App Store and Play Store. The movies project ships as both a SwiftUI client and an Ionic client.'**
   String get stackAlsoProof;
+
+  /// No description provided for @stackAiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI agents'**
+  String get stackAiTitle;
+
+  /// No description provided for @stackAiLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Claude Code, Cursor, and Copilot, used with rules, tests, and review.'**
+  String get stackAiLine;
+
+  /// No description provided for @stackAiProof.
+  ///
+  /// In en, this message translates to:
+  /// **'I treat an AI agent as part of the engineering process, not as a shortcut. The repository tells it how the project works: architecture rules, conventions, reusable skills, and MCP servers for Dart and Serverpod. I stay responsible for the design, and tests and code review decide what gets merged. Taskflow and DAW Music Maker both carry that setup in public.'**
+  String get stackAiProof;
 
   /// No description provided for @techCatProduct.
   ///
@@ -817,6 +859,18 @@ abstract class AppLocalizations {
   /// **'Release'**
   String get techCatRelease;
 
+  /// No description provided for @techCatAgent.
+  ///
+  /// In en, this message translates to:
+  /// **'AI agent'**
+  String get techCatAgent;
+
+  /// No description provided for @techCatTooling.
+  ///
+  /// In en, this message translates to:
+  /// **'Tooling'**
+  String get techCatTooling;
+
   /// No description provided for @techFlutterDetail.
   ///
   /// In en, this message translates to:
@@ -880,8 +934,14 @@ abstract class AppLocalizations {
   /// No description provided for @techServerpodDetail.
   ///
   /// In en, this message translates to:
-  /// **'Dart backend for live orders and inventory'**
+  /// **'Dart backend for Sip & Sync and DAW Music Maker'**
   String get techServerpodDetail;
+
+  /// No description provided for @techRelicDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Dart web server behind the Taskflow REST API'**
+  String get techRelicDetail;
 
   /// No description provided for @techNestDetail.
   ///
@@ -918,6 +978,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Relational data when the model is strict'**
   String get techPostgresDetail;
+
+  /// No description provided for @techRedisDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Caching, rate limits, and real-time events'**
+  String get techRedisDetail;
 
   /// No description provided for @techMongoDetail.
   ///
@@ -1020,6 +1086,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Structured applications in the browser'**
   String get techAngularDetail;
+
+  /// No description provided for @techClaudeDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Project rules, custom skills, and review agents'**
+  String get techClaudeDetail;
+
+  /// No description provided for @techCursorDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Scoped rules for Flutter, server, and tests'**
+  String get techCursorDetail;
+
+  /// No description provided for @techCopilotDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Repository instructions for each part of the code'**
+  String get techCopilotDetail;
+
+  /// No description provided for @techMcpDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Dart and Serverpod tools the agent can call'**
+  String get techMcpDetail;
 
   /// No description provided for @footerCvTitle.
   ///

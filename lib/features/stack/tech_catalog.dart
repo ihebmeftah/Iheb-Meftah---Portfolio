@@ -156,6 +156,13 @@ const techCatalog = <TechFamily>[
         category: _catBackend,
         detail: _serverpodDetail,
       ),
+      TechTool(
+        name: 'Relic',
+        color: Color(0xFF7C3AED),
+        letters: 'Re',
+        category: _catBackend,
+        detail: _relicDetail,
+      ),
     ],
   ),
   TechFamily(
@@ -207,6 +214,13 @@ const techCatalog = <TechFamily>[
         icon: SimpleIcons.postgresql,
         category: _catData,
         detail: _postgresDetail,
+      ),
+      TechTool(
+        name: 'Redis',
+        color: SimpleIconColors.redis,
+        icon: SimpleIcons.redis,
+        category: _catData,
+        detail: _redisDetail,
       ),
       TechTool(
         name: 'MongoDB',
@@ -308,6 +322,44 @@ const techCatalog = <TechFamily>[
         icon: SimpleIcons.apple,
         category: _catRelease,
         detail: _iosDetail,
+      ),
+    ],
+  ),
+  TechFamily(
+    id: 'ai',
+    title: _aiTitle,
+    line: _aiLine,
+    proof: _aiProof,
+    color: SimpleIconColors.claude,
+    icon: Icons.smart_toy,
+    tools: [
+      TechTool(
+        name: 'Claude Code',
+        color: SimpleIconColors.claude,
+        icon: SimpleIcons.claude,
+        category: _catAgent,
+        detail: _claudeDetail,
+      ),
+      TechTool(
+        name: 'Cursor',
+        color: Color(0xFF1B1730),
+        icon: SimpleIcons.cursor,
+        category: _catAgent,
+        detail: _cursorDetail,
+      ),
+      TechTool(
+        name: 'GitHub Copilot',
+        color: Color(0xFF1B1730),
+        icon: SimpleIcons.githubcopilot,
+        category: _catAgent,
+        detail: _copilotDetail,
+      ),
+      TechTool(
+        name: 'MCP',
+        color: Color(0xFF1B1730),
+        icon: SimpleIcons.modelcontextprotocol,
+        category: _catTooling,
+        detail: _mcpDetail,
       ),
     ],
   ),
@@ -435,3 +487,25 @@ String _expressDetail(AppLocalizations l10n) => l10n.techExpressDetail;
 String _reactDetail(AppLocalizations l10n) => l10n.techReactDetail;
 
 String _angularDetail(AppLocalizations l10n) => l10n.techAngularDetail;
+
+String _relicDetail(AppLocalizations l10n) => l10n.techRelicDetail;
+
+String _redisDetail(AppLocalizations l10n) => l10n.techRedisDetail;
+
+String _aiTitle(AppLocalizations l10n) => l10n.stackAiTitle;
+
+String _aiLine(AppLocalizations l10n) => l10n.stackAiLine;
+
+String _aiProof(AppLocalizations l10n) => l10n.stackAiProof;
+
+String _catAgent(AppLocalizations l10n) => l10n.techCatAgent;
+
+String _catTooling(AppLocalizations l10n) => l10n.techCatTooling;
+
+String _claudeDetail(AppLocalizations l10n) => l10n.techClaudeDetail;
+
+String _cursorDetail(AppLocalizations l10n) => l10n.techCursorDetail;
+
+String _copilotDetail(AppLocalizations l10n) => l10n.techCopilotDetail;
+
+String _mcpDetail(AppLocalizations l10n) => l10n.techMcpDetail;

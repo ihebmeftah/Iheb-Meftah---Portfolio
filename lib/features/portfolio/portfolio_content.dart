@@ -57,6 +57,7 @@ abstract final class PortfolioLinks {
     'BLoC',
     'GetX',
     'Serverpod',
+    'Relic',
     'REST',
     'NestJS',
     'Express',
@@ -67,6 +68,7 @@ abstract final class PortfolioLinks {
     'Spring Boot',
     'System design',
     'CI/CD',
+    'AI agents',
   ];
 
   static const softwareSkills = [
@@ -81,11 +83,14 @@ abstract final class PortfolioLinks {
     'Dart',
     'Flutter',
     'NestJS',
+    'Serverpod',
+    'Relic',
     'PostgreSQL',
     'MongoDB',
     'GraphQL',
     'REST',
     'CI/CD',
+    'AI agents',
   ];
 }
 
@@ -167,6 +172,18 @@ List<ExperienceItem> experienceOf(AppLocalizations l10n) {
 
 List<ProjectItem> projectsOf(AppLocalizations l10n) {
   return [
+    ProjectItem(
+      title: l10n.project5Title,
+      body: l10n.project5Body,
+      url: 'https://github.com/ihebmeftah/play_with_relic',
+      image: 'assets/images/taskflow.jpg',
+    ),
+    ProjectItem(
+      title: l10n.project6Title,
+      body: l10n.project6Body,
+      url: 'https://github.com/ihebmeftah/daw_music_maker',
+      image: 'assets/images/daw.jpg',
+    ),
     ProjectItem(
       title: l10n.project1Title,
       body: l10n.project1Body,

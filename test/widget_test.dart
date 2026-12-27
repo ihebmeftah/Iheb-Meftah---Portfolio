@@ -65,6 +65,10 @@ void main() {
     expect(find.text('SwiftUI'), findsOneWidget);
     expect(find.text('React'), findsOneWidget);
     expect(find.text('Crashlytics'), findsOneWidget);
+    expect(find.text('Relic'), findsOneWidget);
+    expect(find.text('Claude Code'), findsOneWidget);
+    expect(find.text('Cursor'), findsOneWidget);
+    expect(find.text('GitHub Copilot'), findsOneWidget);
   });
 
   testWidgets('opens the projects page', (tester) async {
@@ -75,6 +79,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 500));
 
     expect(find.text('Sip & Sync POS'), findsOneWidget);
+    expect(find.text('Taskflow'), findsOneWidget);
+    expect(find.text('DAW Music Maker (in progress)'), findsOneWidget);
   });
 
   testWidgets('asks for a language, then shows French', (tester) async {

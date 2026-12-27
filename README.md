@@ -34,6 +34,8 @@ Personal portfolio site for [Iheb Meftah](https://github.com/ihebmeftah), built 
 
 Projects currently linked from the site:
 
+- [Taskflow](https://github.com/ihebmeftah/play_with_relic) (Relic, Flutter web)
+- [DAW Music Maker](https://github.com/ihebmeftah/daw_music_maker) (Serverpod, Flutter)
 - [Sip & Sync POS](https://github.com/ihebmeftah/sip_sync)
 - [GraphQL API](https://github.com/ihebmeftah/nest_graphql)
 - [E-commerce application](https://github.com/ihebmeftah/E-commerce-Full-App-Web-Getx---Firebase-Mvc)

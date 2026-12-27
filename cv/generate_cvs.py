@@ -68,21 +68,25 @@ PROFILES = {
         "Mobile developer in Germany, looking for a new position and a new way to contribute. "
         "I ship Flutter applications for iOS and Android, from the first feature through release, "
         "and I also work with Java and system design. At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent."
+        " I use AI coding agents (Claude Code, Cursor, GitHub Copilot) in a structured way: clear project rules, tests, and code review."
     ),
     "en_general": (
         "Software engineer in Germany, looking for a new position and a new way to contribute on a product team. "
         "I design mobile products and the services behind them, with Java, system design, Flutter, and REST. "
         "At EdTrust I led EdTeacher, EdManager, EdStudent, and EdParent."
+        " I use AI coding agents (Claude Code, Cursor, GitHub Copilot) in a structured way: clear project rules, tests, and code review."
     ),
     "de_flutter": (
         "Mobile-Entwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag. "
         "Ich liefere Flutter-Anwendungen für iOS und Android, von der Funktion bis zum Release, "
         "und bringe auch Java und Systemdesign mit. Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet."
+        " Mit KI-Agenten (Claude Code, Cursor, GitHub Copilot) arbeite ich strukturiert: mit klaren Projektregeln, Tests und Code-Reviews."
     ),
     "de_general": (
         "Softwareentwickler in Deutschland, auf der Suche nach einer neuen Position und einem neuen Beitrag im Produktteam. "
         "Ich entwerfe mobile Produkte und die Dienste dahinter, mit Java, Systemdesign, Flutter und REST. "
         "Bei EdTrust habe ich EdTeacher, EdManager, EdStudent und EdParent geleitet."
+        " Mit KI-Agenten (Claude Code, Cursor, GitHub Copilot) arbeite ich strukturiert: mit klaren Projektregeln, Tests und Code-Reviews."
     ),
 }
 
@@ -352,6 +356,16 @@ EDU = {
 PROJECTS = {
     "en_flutter": [
         (
+            "Taskflow",
+            "Team workspace: Dart REST API on Relic, Flutter web client, real-time inbox over WebSocket, permissions per user, PostgreSQL, and Redis.",
+            "https://github.com/ihebmeftah/play_with_relic",
+        ),
+        (
+            "DAW Music Maker (in progress)",
+            "Collaborative music studio with Flutter and Serverpod. Project sharing with roles and invitations, shared tempo, and metronome.",
+            "https://github.com/ihebmeftah/daw_music_maker",
+        ),
+        (
             "Sip &amp; Sync POS",
             "Flutter, Dart, and Serverpod. Café system for several locations, with real-time orders and inventory. Built for the Serverpod Flutter Hackathon (Devpost).",
             "https://github.com/ihebmeftah/sip_sync",
@@ -368,6 +382,16 @@ PROJECTS = {
         ),
     ],
     "en_general": [
+        (
+            "Taskflow",
+            "Team workspace: Dart REST API on Relic, Flutter web client, real-time inbox over WebSocket, permissions per user, PostgreSQL, and Redis.",
+            "https://github.com/ihebmeftah/play_with_relic",
+        ),
+        (
+            "DAW Music Maker (in progress)",
+            "Collaborative music studio with Flutter and Serverpod. Project sharing with roles and invitations, shared tempo, and metronome.",
+            "https://github.com/ihebmeftah/daw_music_maker",
+        ),
         (
             "Sip &amp; Sync POS",
             "Flutter client with a Serverpod backend. Multi-location café operations, real-time orders, and inventory. Serverpod Flutter Hackathon (Devpost).",
@@ -391,6 +415,16 @@ PROJECTS = {
     ],
     "de_flutter": [
         (
+            "Taskflow",
+            "Team-Workspace: Dart-REST-API mit Relic, Flutter-Web-Client, Echtzeit-Postfach über WebSocket, Berechtigungen pro Benutzer, PostgreSQL und Redis.",
+            "https://github.com/ihebmeftah/play_with_relic",
+        ),
+        (
+            "DAW Music Maker (in Entwicklung)",
+            "Kollaboratives Musikstudio mit Flutter und Serverpod. Geteilte Projekte mit Rollen und Einladungen, gemeinsames Tempo und Metronom.",
+            "https://github.com/ihebmeftah/daw_music_maker",
+        ),
+        (
             "Sip &amp; Sync POS",
             "Flutter, Dart und Serverpod. Kassensystem für Cafés mit mehreren Standorten, Echtzeit-Bestellungen und Bestände. Serverpod Flutter Hackathon (Devpost).",
             "https://github.com/ihebmeftah/sip_sync",
@@ -407,6 +441,16 @@ PROJECTS = {
         ),
     ],
     "de_general": [
+        (
+            "Taskflow",
+            "Team-Workspace: Dart-REST-API mit Relic, Flutter-Web-Client, Echtzeit-Postfach über WebSocket, Berechtigungen pro Benutzer, PostgreSQL und Redis.",
+            "https://github.com/ihebmeftah/play_with_relic",
+        ),
+        (
+            "DAW Music Maker (in Entwicklung)",
+            "Kollaboratives Musikstudio mit Flutter und Serverpod. Geteilte Projekte mit Rollen und Einladungen, gemeinsames Tempo und Metronom.",
+            "https://github.com/ihebmeftah/daw_music_maker",
+        ),
         (
             "Sip &amp; Sync POS",
             "Flutter-Client mit Serverpod-Backend. Café-Betrieb an mehreren Standorten, Echtzeit-Bestellungen und Bestände. Serverpod Flutter Hackathon (Devpost).",
@@ -433,32 +477,36 @@ PROJECTS = {
 SKILLS = {
     "en_flutter": [
         ("Mobile", "Flutter, Dart, GetX, BLoC, SwiftUI, iOS, Android"),
-        ("Data and APIs", "Firebase, REST APIs, Serverpod, Shelf, Frog, offline synchronization, local storage"),
+        ("Data and APIs", "Firebase, REST APIs, Serverpod, Relic, Shelf, Frog, Redis, offline synchronization, local storage"),
         ("Product features", "Barcode scanning, geolocation, maps, authentication, real-time updates"),
         ("Engineering", "CI/CD, Git, GitHub, scalable app architecture"),
         ("Also used", "Java, system design, software architecture, TypeScript, NestJS, Express, Angular, Ionic, PostgreSQL, MongoDB"),
+        ("AI-assisted development", "Claude Code, Cursor, GitHub Copilot, project rules, custom skills, MCP servers"),
     ],
     "en_general": [
         ("Languages", "Java, Dart, TypeScript, JavaScript"),
         ("Architecture", "System design, software architecture, API design"),
         ("Mobile", "Flutter, GetX, BLoC, SwiftUI, Ionic, iOS, Android"),
-        ("Backend", "NestJS, Express, Serverpod, Shelf, Frog, REST APIs, GraphQL"),
-        ("Data", "PostgreSQL, MongoDB, Firebase, local storage, offline synchronization"),
+        ("Backend", "NestJS, Express, Serverpod, Relic, Shelf, Frog, REST APIs, GraphQL"),
+        ("Data", "PostgreSQL, MongoDB, Redis, Firebase, local storage, offline synchronization"),
         ("Engineering", "CI/CD, Git, GitHub, authentication, real-time communication"),
+        ("AI-assisted development", "Claude Code, Cursor, GitHub Copilot, project rules, custom skills, MCP servers"),
     ],
     "de_flutter": [
         ("Mobile", "Flutter, Dart, GetX, BLoC, SwiftUI, iOS, Android"),
-        ("Daten und APIs", "Firebase, REST-APIs, Serverpod, Shelf, Frog, Offline-Synchronisation, lokale Speicherung"),
+        ("Daten und APIs", "Firebase, REST-APIs, Serverpod, Relic, Shelf, Frog, Redis, Offline-Synchronisation, lokale Speicherung"),
         ("Produktfunktionen", "Barcode-Erfassung, Geolokalisierung, Karten, Authentifizierung, Echtzeitdaten"),
         ("Engineering", "CI/CD, Git, GitHub, skalierbare App-Architektur"),
         ("Weitere Praxis", "Java, Systemdesign, Softwarearchitektur, TypeScript, NestJS, Express, Angular, Ionic, PostgreSQL, MongoDB"),
+        ("KI-gestützte Entwicklung", "Claude Code, Cursor, GitHub Copilot, Projektregeln, eigene Skills, MCP-Server"),
     ],
     "de_general": [
         ("Sprachen und Plattformen", "Java, Dart, TypeScript, JavaScript, Flutter, Ionic, iOS, Android"),
         ("Architektur", "Systemdesign, Softwarearchitektur, API-Design"),
-        ("Backend", "NestJS, Express, Serverpod, Shelf, Frog, REST-APIs, GraphQL"),
-        ("Daten", "PostgreSQL, MongoDB, Firebase, lokale Speicherung, Offline-Synchronisation"),
+        ("Backend", "NestJS, Express, Serverpod, Relic, Shelf, Frog, REST-APIs, GraphQL"),
+        ("Daten", "PostgreSQL, MongoDB, Redis, Firebase, lokale Speicherung, Offline-Synchronisation"),
         ("Engineering", "CI/CD, Git, GitHub, Authentifizierung, Echtzeitkommunikation, GetX, BLoC"),
+        ("KI-gestützte Entwicklung", "Claude Code, Cursor, GitHub Copilot, Projektregeln, eigene Skills, MCP-Server"),
     ],
 }
 
@@ -602,8 +650,8 @@ def pdf_styles():
         "body": ParagraphStyle(
             "body",
             fontName="Arial",
-            fontSize=9,
-            leading=11.3,
+            fontSize=8.8,
+            leading=10.6,
             textColor=INK,
             alignment=TA_LEFT,
         ),
@@ -643,8 +691,8 @@ def pdf_styles():
         "skill": ParagraphStyle(
             "skill",
             fontName="Arial",
-            fontSize=9,
-            leading=11.2,
+            fontSize=8.8,
+            leading=10.5,
             textColor=INK,
         ),
     }
@@ -653,7 +701,7 @@ def pdf_styles():
 def section_heading(text, styles):
     label = Paragraph(esc(text).upper(), styles["section"])
     rule = HRFlowable(width="100%", thickness=0.6, color=RULE, spaceBefore=0, spaceAfter=2)
-    return KeepTogether([Spacer(1, 5), label, rule])
+    return KeepTogether([Spacer(1, 4), label, rule])
 
 
 def job_block(job, styles):
@@ -721,6 +769,7 @@ def build_pdf(key: str):
         f"&nbsp;&nbsp;<b>Portfolio:</b> <a href='{PORTFOLIO}' color='#0B3A82'>ihebportfolio.web.app</a>",
         styles["contact"],
     )
+    left += [Spacer(1, 6), email_phone, links]
     header = Table([[left, photo]], colWidths=[148 * mm, 30 * mm])
     header.setStyle(
         TableStyle(
@@ -735,7 +784,7 @@ def build_pdf(key: str):
         )
     )
 
-    story = [header, Spacer(1, 3), email_phone, links]
+    story = [header]
     story.append(section_heading(labels["profile"], styles))
     story.append(Paragraph(esc(PROFILES[key]), styles["body"]))
     story.append(section_heading(labels["experience"], styles))

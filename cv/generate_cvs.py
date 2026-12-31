@@ -4,7 +4,7 @@
 from pathlib import Path
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Mm, Pt, RGBColor
@@ -35,6 +35,8 @@ FONT_BOLD = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 
 pdfmetrics.registerFont(TTFont("Arial", FONT))
 pdfmetrics.registerFont(TTFont("Arial-Bold", FONT_BOLD))
+# Without the family mapping, <b> inside paragraphs renders as regular text.
+pdfmetrics.registerFontFamily("Arial", normal="Arial", bold="Arial-Bold", italic="Arial", boldItalic="Arial-Bold")
 
 INK = HexColor("#1C1C1C")
 MUTED = HexColor("#3F3F3F")
@@ -47,6 +49,7 @@ PHONE = "+49 155 11063642"
 LINKEDIN = "https://www.linkedin.com/in/ihebmeftah666/"
 GITHUB = "https://github.com/ihebmeftah"
 PORTFOLIO = "https://ihebportfolio.web.app"
+PROJECT_NAME_MM = 34
 
 
 def esc(text: str) -> str:
@@ -353,122 +356,145 @@ EDU = {
     ),
 }
 
+# One line per project: name, what it is, main technologies, repository.
 PROJECTS = {
     "en_flutter": [
         (
             "Taskflow",
-            "Team workspace: Dart REST API on Relic, Flutter web client, real-time inbox over WebSocket, permissions per user, PostgreSQL, and Redis.",
+            "Team workspace with real-time inbox and permissions",
+            "Relic, Flutter, PostgreSQL, Redis",
             "https://github.com/ihebmeftah/play_with_relic",
         ),
         (
-            "DAW Music Maker (in progress)",
-            "Collaborative music studio with Flutter and Serverpod. Project sharing with roles and invitations, shared tempo, and metronome.",
+            "DAW Music Maker",
+            "Collaborative music studio (in progress)",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/daw_music_maker",
         ),
         (
-            "Sip &amp; Sync POS",
-            "Flutter, Dart, and Serverpod. Café system for several locations, with real-time orders and inventory. Built for the Serverpod Flutter Hackathon (Devpost).",
+            "Sip & Sync POS",
+            "Multi-location café POS, Serverpod Flutter Hackathon",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/sip_sync",
         ),
         (
-            "E-commerce application",
-            "Flutter, GetX, Firebase, and MVC, covering storefront flows on mobile and web.",
+            "E-commerce App",
+            "Online store for mobile and web",
+            "Flutter, GetX, Firebase, MVC",
             "https://github.com/ihebmeftah/E-commerce-Full-App-Web-Getx---Firebase-Mvc",
         ),
         (
-            "Movies applications",
-            "One client in Ionic and TypeScript, and a native SwiftUI client.",
+            "Movies Apps",
+            "Cross-platform client and native iOS app",
+            "Ionic, TypeScript, SwiftUI",
             "https://github.com/ihebmeftah/movies_ionic_project",
         ),
     ],
     "en_general": [
         (
             "Taskflow",
-            "Team workspace: Dart REST API on Relic, Flutter web client, real-time inbox over WebSocket, permissions per user, PostgreSQL, and Redis.",
+            "Team workspace with real-time inbox and permissions",
+            "Relic, Flutter, PostgreSQL, Redis",
             "https://github.com/ihebmeftah/play_with_relic",
         ),
         (
-            "DAW Music Maker (in progress)",
-            "Collaborative music studio with Flutter and Serverpod. Project sharing with roles and invitations, shared tempo, and metronome.",
+            "DAW Music Maker",
+            "Collaborative music studio (in progress)",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/daw_music_maker",
         ),
         (
-            "Sip &amp; Sync POS",
-            "Flutter client with a Serverpod backend. Multi-location café operations, real-time orders, and inventory. Serverpod Flutter Hackathon (Devpost).",
+            "Sip & Sync POS",
+            "Multi-location café POS, Serverpod Flutter Hackathon",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/sip_sync",
         ),
         (
             "GraphQL API",
-            "TypeScript service with NestJS and GraphQL.",
+            "Backend service with a GraphQL interface",
+            "NestJS, TypeScript, GraphQL",
             "https://github.com/ihebmeftah/nest_graphql",
         ),
         (
-            "E-commerce application",
-            "Flutter, GetX, Firebase, and MVC for mobile and web.",
+            "E-commerce App",
+            "Online store for mobile and web",
+            "Flutter, GetX, Firebase, MVC",
             "https://github.com/ihebmeftah/E-commerce-Full-App-Web-Getx---Firebase-Mvc",
         ),
         (
-            "Movies applications",
-            "Ionic/TypeScript client and a native SwiftUI client, against the same product idea.",
+            "Movies Apps",
+            "Cross-platform client and native iOS app",
+            "Ionic, TypeScript, SwiftUI",
             "https://github.com/ihebmeftah/movieapp_ios_swiftui",
         ),
     ],
     "de_flutter": [
         (
             "Taskflow",
-            "Team-Workspace: Dart-REST-API mit Relic, Flutter-Web-Client, Echtzeit-Postfach über WebSocket, Berechtigungen pro Benutzer, PostgreSQL und Redis.",
+            "Team-Workspace mit Echtzeit-Postfach und Rechten",
+            "Relic, Flutter, PostgreSQL, Redis",
             "https://github.com/ihebmeftah/play_with_relic",
         ),
         (
-            "DAW Music Maker (in Entwicklung)",
-            "Kollaboratives Musikstudio mit Flutter und Serverpod. Geteilte Projekte mit Rollen und Einladungen, gemeinsames Tempo und Metronom.",
+            "DAW Music Maker",
+            "Kollaboratives Musikstudio (in Entwicklung)",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/daw_music_maker",
         ),
         (
-            "Sip &amp; Sync POS",
-            "Flutter, Dart und Serverpod. Kassensystem für Cafés mit mehreren Standorten, Echtzeit-Bestellungen und Bestände. Serverpod Flutter Hackathon (Devpost).",
+            "Sip & Sync POS",
+            "Kassensystem für Cafés, Serverpod Flutter Hackathon",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/sip_sync",
         ),
         (
-            "E-Commerce-Anwendung",
-            "Flutter, GetX, Firebase und MVC für Shop-Abläufe auf Mobile und Web.",
+            "E-Commerce-App",
+            "Onlineshop für Mobile und Web",
+            "Flutter, GetX, Firebase, MVC",
             "https://github.com/ihebmeftah/E-commerce-Full-App-Web-Getx---Firebase-Mvc",
         ),
         (
-            "Film-Anwendungen",
-            "Ein Client mit Ionic und TypeScript sowie ein nativer SwiftUI-Client.",
+            "Film-Apps",
+            "Plattformübergreifender Client und native iOS-App",
+            "Ionic, TypeScript, SwiftUI",
             "https://github.com/ihebmeftah/movies_ionic_project",
         ),
     ],
     "de_general": [
         (
             "Taskflow",
-            "Team-Workspace: Dart-REST-API mit Relic, Flutter-Web-Client, Echtzeit-Postfach über WebSocket, Berechtigungen pro Benutzer, PostgreSQL und Redis.",
+            "Team-Workspace mit Echtzeit-Postfach und Rechten",
+            "Relic, Flutter, PostgreSQL, Redis",
             "https://github.com/ihebmeftah/play_with_relic",
         ),
         (
-            "DAW Music Maker (in Entwicklung)",
-            "Kollaboratives Musikstudio mit Flutter und Serverpod. Geteilte Projekte mit Rollen und Einladungen, gemeinsames Tempo und Metronom.",
+            "DAW Music Maker",
+            "Kollaboratives Musikstudio (in Entwicklung)",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/daw_music_maker",
         ),
         (
-            "Sip &amp; Sync POS",
-            "Flutter-Client mit Serverpod-Backend. Café-Betrieb an mehreren Standorten, Echtzeit-Bestellungen und Bestände. Serverpod Flutter Hackathon (Devpost).",
+            "Sip & Sync POS",
+            "Kassensystem für Cafés, Serverpod Flutter Hackathon",
+            "Flutter, Serverpod",
             "https://github.com/ihebmeftah/sip_sync",
         ),
         (
             "GraphQL-API",
-            "TypeScript-Dienst mit NestJS und GraphQL.",
+            "Backend-Dienst mit GraphQL-Schnittstelle",
+            "NestJS, TypeScript, GraphQL",
             "https://github.com/ihebmeftah/nest_graphql",
         ),
         (
-            "E-Commerce-Anwendung",
-            "Flutter, GetX, Firebase und MVC für Mobile und Web.",
+            "E-Commerce-App",
+            "Onlineshop für Mobile und Web",
+            "Flutter, GetX, Firebase, MVC",
             "https://github.com/ihebmeftah/E-commerce-Full-App-Web-Getx---Firebase-Mvc",
         ),
         (
-            "Film-Anwendungen",
-            "Client in Ionic/TypeScript und nativer SwiftUI-Client zur selben Produktidee.",
+            "Film-Apps",
+            "Plattformübergreifender Client und native iOS-App",
+            "Ionic, TypeScript, SwiftUI",
             "https://github.com/ihebmeftah/movieapp_ios_swiftui",
         ),
     ],
@@ -513,15 +539,15 @@ SKILLS = {
 LANGS = {
     "en": [
         ("Arabic", "Native"),
-        ("French", "Second language"),
+        ("French", "Fluent"),
         ("English", "Full professional proficiency"),
-        ("German", "A2 — currently learning"),
+        ("German", "Basic (A2)"),
     ],
     "de": [
         ("Arabisch", "Muttersprache"),
-        ("Französisch", "Zweitsprache"),
-        ("Englisch", "Fließend (Berufssprache)"),
-        ("Deutsch", "A2 — derzeit im Lernprozess"),
+        ("Französisch", "Fließend"),
+        ("Englisch", "Verhandlungssicher"),
+        ("Deutsch", "Grundkenntnisse (A2)"),
     ],
 }
 
@@ -724,6 +750,44 @@ def job_block(job, styles):
     return KeepTogether([Spacer(1, 3), head, org, Spacer(1, 1), body])
 
 
+PLAIN_CELLS = [
+    ("VALIGN", (0, 0), (-1, -1), "TOP"),
+    ("LEFTPADDING", (0, 0), (-1, -1), 0),
+    ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+    ("TOPPADDING", (0, 0), (-1, -1), 1),
+    ("BOTTOMPADDING", (0, 0), (-1, -1), 1.2),
+]
+
+
+def project_row(name, detail, tech, url, styles):
+    """Name, description and right-aligned technologies on a single line."""
+    tech_width = pdfmetrics.stringWidth(tech, "Arial", styles["dates"].fontSize) + 2
+    name_width = PROJECT_NAME_MM * mm
+    row = Table(
+        [[
+            Paragraph(f"<a href='{url}' color='#0B3A82'><b>{esc(name)}</b></a>", styles["body"]),
+            Paragraph(esc(detail), styles["body"]),
+            Paragraph(f"<font color='#3F3F3F'>{esc(tech)}</font>", styles["dates"]),
+        ]],
+        colWidths=[name_width, 178 * mm - name_width - tech_width, tech_width],
+    )
+    row.setStyle(TableStyle(PLAIN_CELLS))
+    return row
+
+
+def language_table(langs, styles):
+    """One column per language: name above, level below."""
+    table = Table(
+        [
+            [Paragraph(f"<b>{esc(n)}</b>", styles["body"]) for n, _ in langs],
+            [Paragraph(esc(level), styles["meta"]) for _, level in langs],
+        ],
+        colWidths=[178 * mm / len(langs)] * len(langs),
+    )
+    table.setStyle(TableStyle(PLAIN_CELLS))
+    return table
+
+
 def build_pdf(key: str):
     labels = LABELS[key]
     styles = pdf_styles()
@@ -813,18 +877,8 @@ def build_pdf(key: str):
     story.append(Paragraph(esc(edu_org), styles["meta"]))
 
     story.append(section_heading(labels["projects"], styles))
-    for name, detail, url in PROJECTS[key]:
-        story.append(
-            KeepTogether(
-                [
-                    Spacer(1, 2),
-                    Paragraph(
-                        f"<a href='{url}' color='#0B3A82'><b>{name}</b> — {esc(detail)}</a>",
-                        styles["body"],
-                    ),
-                ]
-            )
-        )
+    for name, detail, tech, url in PROJECTS[key]:
+        story.append(project_row(name, detail, tech, url, styles))
 
     story.append(section_heading(labels["skills"], styles))
     for i, (group, items) in enumerate(SKILLS[key]):
@@ -833,8 +887,8 @@ def build_pdf(key: str):
             story.append(Spacer(1, 1.5))
 
     story.append(section_heading(labels["languages"], styles))
-    lang_bits = " · ".join(f"<b>{esc(n)}</b> — {esc(level)}" for n, level in LANGS[labels["lang"]])
-    story.append(Paragraph(lang_bits, styles["body"]))
+    story.append(Spacer(1, 1))
+    story.append(language_table(LANGS[labels["lang"]], styles))
 
     doc.build(story)
     return path
@@ -1042,12 +1096,15 @@ def build_docx(key: str):
     add_text(p, edu_org, 11, False, (0x3F, 0x3F, 0x3F))
 
     h1(labels["projects"])
-    for name, detail, url in PROJECTS[key]:
+    for name, detail, tech, url in PROJECTS[key]:
         p = doc.add_paragraph()
-        tighten(p, 6, 2, 1.05)
-        add_hyperlink(p, name.replace("&amp;", "&"), url, 12, bold=True)
-        add_text(p, " — ", 11)
-        add_hyperlink(p, detail, url, 11)
+        tighten(p, 1, 2, 1.05)
+        stops = p.paragraph_format.tab_stops
+        stops.add_tab_stop(Mm(PROJECT_NAME_MM))
+        stops.add_tab_stop(Mm(178), WD_TAB_ALIGNMENT.RIGHT)
+        add_hyperlink(p, name, url, 10, bold=True)
+        add_text(p, f"\t{detail}", 10)
+        add_text(p, f"\t{tech}", 10, False, (0x3F, 0x3F, 0x3F))
 
     h1(labels["skills"])
     for group, items in SKILLS[key]:
@@ -1057,11 +1114,15 @@ def build_docx(key: str):
         add_text(p, items, 11)
 
     h1(labels["languages"])
-    for name, level in LANGS[labels["lang"]]:
+    langs = LANGS[labels["lang"]]
+    for row in (0, 1):
         p = doc.add_paragraph()
         tighten(p, 0, 0)
-        add_text(p, f"{name}: ", 11, True)
-        add_text(p, level, 11)
+        for i, lang_entry in enumerate(langs):
+            if i:
+                p.paragraph_format.tab_stops.add_tab_stop(Mm(178 * i / len(langs)))
+                add_text(p, "\t", 10)
+            add_text(p, lang_entry[row], 10, row == 0, None if row == 0 else (0x3F, 0x3F, 0x3F))
 
     path = ROOT / f"{FILES[key]}.docx"
     doc.save(path)
